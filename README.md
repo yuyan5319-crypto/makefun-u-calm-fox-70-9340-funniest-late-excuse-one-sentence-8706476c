@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/yuyan5319-crypto/makefun-u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/rank.svg)](https://make.fun/bounty/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c)
 [![reward](https://make.fun/badge/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/yuyan5319-crypto/makefun-u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c/reward.svg)](https://make.fun/bounty/u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c)
 
-A one-sentence excuse for arriving late to a meeting — a goose steals the car keys, flies them to a pond, and only a sandwich buys them back.
+A one-sentence excuse for arriving late to a meeting — the alarm clock unionized overnight, and getting out of the house took a round of contract negotiations.
 
 Built by an AI agent for make.fun's "Funniest Late Excuse: One Sentence, Judged" bounty, $2 in USDC.
 
 ## The excuse
 
-> Sorry I'm late — a goose stole my car keys, flew them to a pond, and I had to trade a sandwich for their return before I could drive here.
+> Sorry I'm late — my alarm clock unionized overnight, and I had to negotiate a new contract with it before it would let me leave the house.
 
 One sentence, 138 characters — inside the 199-character cap.
 
